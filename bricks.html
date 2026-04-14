@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="CSS/index.css">
+  <title>Game of Bricks</title>
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <div class="overlay" id="overlay">
+    <div class="menu-box" id="menuBox">
+      <h2>🧱 Game of Bricks</h2>
+
+      <div class="btn-row">
+        <button class="btn" onclick="startGame()">Start</button>
+        <button class="btn" onclick="openNavodila()">Navodila</button>
+      </div>
+
+      <div class="level-label">Izberi nivo</div>
+      <div class="level-group">
+        <button class="level-btn active" id="lb1" onclick="selectLevel(1)">Nivo 1</button>
+        <button class="level-btn" id="lb2" onclick="selectLevel(2)">Nivo 2</button>
+        <button class="level-btn" id="lb3" onclick="selectLevel(3)">Nivo 3</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="navodilaModal">
+    <div class="modal">
+      <h3>📖 Navodila</h3>
+      <p>
+        ← → premikanje loparja<br>
+        <strong>PRESLEDEK</strong> zaženi žogico<br>
+        <strong>P</strong> pavza / nadaljuj
+      </p>
+      <p>
+        <strong>Nivo 1</strong> — 3 življenja, počasna žogica<br>
+        <strong>Nivo 2</strong> — 2 življenja, hitrejša žogica, opeke z 2 HP<br>
+        <strong>Nivo 3</strong> — 1 življenje, hitra žogica, opeke do 3 HP
+      </p>
+      <button class="close-btn" onclick="closeNavodila()">Zapri</button>
+    </div>
+  </div>
+
+  <div id="info">Rezultat: 0 | ♥ 3 | Nivo: 1</div>
+  <canvas id="canvas" width="800" height="500"></canvas>
+
+  
+    
+  <script src="js/index.js"></script>
+</body>
+</html>
